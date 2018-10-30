@@ -1,4 +1,0 @@
-# Языки разметки
-* [[https://github.com/YktTolyamba/test/wiki/Markdown/|Markdown]]
-* Creole
-* Textile
